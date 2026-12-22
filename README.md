@@ -2,11 +2,11 @@
 
 # Richard Rodas
 
-**Full Stack Developer · Angular · React · Nest.js**
+**Senior Full-Stack Engineer · AI/LLM Applications**
 
-📍 Lima, Peru
+Lima, Peru · Remote for US teams (EST-aligned)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rodasridar.dev-286A3C?style=for-the-badge&labelColor=1B4D2B&logoColor=white&logo=googlechrome)](https://www.rodasridar.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rodasridar.dev-286A3C?style=for-the-badge&labelColor=1B4D2B&logoColor=white&logo=googlechrome)](https://rodasridar.dev)
 [![Email](https://img.shields.io/badge/Email-richard%40rodasridar.dev-286A3C?style=for-the-badge&labelColor=1B4D2B&logoColor=white&logo=gmail)](mailto:richard@rodasridar.dev)
 [![X](https://img.shields.io/badge/X-%40rodasridar-286A3C?style=for-the-badge&labelColor=1B4D2B&logoColor=white&logo=x)](https://x.com/rodasridar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rodasridar-286A3C?style=for-the-badge&labelColor=1B4D2B&logoColor=white&logo=linkedin)](https://www.linkedin.com/in/rodasridar)
@@ -15,13 +15,13 @@
 
 ## About me
 
-Hi there 👋. I'm Richard Rodas, a results-driven Full Stack Developer from Lima, Peru, with 5+ years building complex web applications, mostly for the banking and financial sector. I work across the whole stack with Angular, React and Nest.js, backed by solid testing with Jest and Cypress.
+I'm Richard Rodas, a Senior Full-Stack Engineer who builds LLM-powered products end to end: agents with tool calling, retrieval (RAG), MCP integrations and the production backend, frontend and observability around them. I have 5+ years shipping software for top-tier banks in Peru and Mexico and for ManpowerGroup's global AI talent platform (100K+ users).
 
-Along the way I've built a weekly blog platform used by **100,000 employees**, migrated a legacy ASP.NET + Angular system to **Nest.js + React microservices** with a **50% performance gain**, and designed a **Single Sign-On** system that unified employee access across an organization's apps. Lately, I've been bringing **LLMs, RAG and autonomous agents** into production products.
+I run AI agents in production on WhatsApp for real businesses, build custom MCP servers, and use evaluation sets to refine agents on quality, accuracy and safety. I'm also the founder of 4Castly, a multi-tenant forecasting SaaS, and I built the full production stack of Magrolabs solo.
 
-Beyond my 9-to-5, I'm the founder of **Magrolabs**, a D2C supplements brand whose entire tech stack I build and run solo.
+Open to AI Engineer, Applied AI / LLM Applications Engineer and Senior Full-Stack (AI) roles, remote with US companies or in Lima. Based in Lima, Peru (EST-aligned).
 
-🌎 Spanish (native) · English (C1) · Portuguese (professional)
+Spanish (native) · English (C1) · Portuguese (professional)
 
 ## Tech stack
 
